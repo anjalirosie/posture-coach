@@ -1,6 +1,8 @@
 # posture-coach
 
-Slouching while studying is easy to do without noticing, so this watches you through the webcam and gives you a nudge when you've been slouching or leaning for a while. It tries not to bug you every time you look at your phone. Everything runs locally and no video is saved.
+I was always slouching, to the point where my mom almost got me a back brace or a neck brace. So I built this instead.
+
+It watches you through the webcam and gives you a nudge when you've been slouching or leaning for a while. It tries not to bug you every time you look at your phone. Everything runs locally and no video is saved.
 
 ![session](media/session.gif)
 
