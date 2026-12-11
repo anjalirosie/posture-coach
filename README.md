@@ -18,7 +18,7 @@ This is a simulated 20 minute session. Grey is when posture was actually bad, bl
 
 ## Results
 
-I couldn't find a dataset of people slouching at desks, so I trained and tested on a simulated person with random body proportions, noise, head turns, etc. I checked that the MediaPipe part loads and runs, but I haven't been able to test the live webcam mode on a real person yet.
+I couldn't find a dataset of people slouching at desks, and I was too lazy to take a 100 pictures of me slouching (lol) so I trained and tested on a simulated person with random body proportions, noise, head turns, etc. I checked that the MediaPipe part loads and runs, but I haven't been able to test the live webcam mode on a real person yet.
 
 Accuracy per frame on 100 new simulated people:
 - logistic regression without calibration: 88.5%
